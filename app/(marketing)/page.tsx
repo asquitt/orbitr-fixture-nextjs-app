@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Northline Home Services | Heating and Plumbing",
+  title: "Northline Home Services | Home",
   description: "Northline Home Services fixes heating, cooling and plumbing for homes.",
 };
 
