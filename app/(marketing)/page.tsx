@@ -1,6 +1,6 @@
 export const metadata = {
   title: "Northline Home Services | Heating and Plumbing",
-  description: "Northline Home Services repairs heating, cooling and plumbing for homes in Jersey City and Hoboken.",
+  description: "Northline Home Services fixes heating, cooling and plumbing for homes.",
 };
 
 export default function MarketingHomePage() {
