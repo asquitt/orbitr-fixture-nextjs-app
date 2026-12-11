@@ -7,7 +7,7 @@ export default function MarketingHomePage() {
   return (
     <main>
       <h1>Northline Home Services</h1>
-      <p>Heating, cooling and plumbing repairs for homes.</p>
+      <p>Heating, cooling and plumbing repairs for homes this week.</p>
       <ul>
         <li>Furnace and boiler repair</li>
         <li>Air conditioning service</li>
