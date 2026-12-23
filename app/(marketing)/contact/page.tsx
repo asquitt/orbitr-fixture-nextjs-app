@@ -1,3 +1,5 @@
+import SiteHeader from "@/components/SiteHeader";
+
 export default function ContactPage() {
-  return <main><h1>Contact</h1></main>;
+  return <><SiteHeader /><main><h1>Contact</h1></main></>;
 }
