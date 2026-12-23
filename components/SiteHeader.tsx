@@ -8,7 +8,7 @@ const LINKS = [
 export default function SiteHeader() {
   return (
     <header>
-      <p>Same-day repairs in Dayton</p>
+      <p>Same-day repairs across Dayton</p>
       <nav>
         {LINKS.map((link) => (
           <Link key={link.href} href={link.href}>
