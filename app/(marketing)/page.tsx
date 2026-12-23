@@ -8,7 +8,6 @@ export default function MarketingHomePage() {
     <main>
       <h1>Northline Home Services</h1>
       <p>Heating, cooling and plumbing repairs for homes.</p>
-      <p><a href="/contact/">Get a quote</a></p>
       <ul>
         <li>Furnace and boiler repair</li>
         <li>Air conditioning service</li>
