@@ -13,18 +13,12 @@ export default function ServicesPage() {
         <p>
           <Link href="/contact/" className="cta" style={button}>
             Book a visit
-          </Link>{" "}
-          <Link href="https://example.com/map" className="cta" style={button}>
-            Get directions
           </Link>
         </p>
         <ServiceArea />
         <footer>
           <Link href="/contact/" className="cta" style={button}>
             Book a visit
-          </Link>{" "}
-          <Link href="https://example.com/map" className="cta" style={button}>
-            Get directions
           </Link>
         </footer>
       </main>
