@@ -7,7 +7,7 @@ export default function ContactPage() {
       <SiteHeader />
       <main>
         <h1>Contact</h1>
-        <Card title="Repairs" text="We fix leaks, drains and heaters." />
+        <Card title="Home repairs" text="We fix leaks, drains and heaters." />
         <Card title="Yearly check" text="One visit before each winter." />
       </main>
     </>
